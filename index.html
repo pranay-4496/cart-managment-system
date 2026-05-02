@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern E-Shop</title>
+
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <h1>SwiftShop</h1>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <!-- Filters -->
+    <div class="filter-nav">
+        <button class="filter-btn" onclick="filterProducts('All')">
+            <span>All</span>
+        </button>
+
+        <button class="filter-btn" onclick="filterProducts('Chocolates')">
+            <span>🍫</span>Choc
+        </button>
+
+        <button class="filter-btn" onclick="filterProducts('Drinks')">
+            <span>🥤</span>Drink
+        </button>
+
+        <button class="filter-btn" onclick="filterProducts('Chips')">
+            <span>🍟</span>Chips
+        </button>
+
+        <button class="filter-btn" onclick="filterProducts('Biscuits')">
+            <span>🍪</span>Bisc
+        </button>
+
+        <button class="filter-btn" onclick="filterProducts('Icecreams')">
+            <span>🍦</span>Icecreams
+        </button>
+    </div>
+
+    <!-- Product Grid -->
+    <main id="product-grid" class="container"></main>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer" class="drawer">
+        
+        <div class="drawer-header">
+            <h2>Your Bag</h2>
+            <button class="close-btn" onclick="toggleCart()">✕</button>
+        </div>
+
+        <!-- Cart Items -->
+        <div id="cart-items-list"></div>
+
+        <!-- Footer -->
+        <div class="drawer-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total">₹0.00</span>
+            </div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay" onclick="toggleCart()"></div>
+
+    <!-- Link External JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
